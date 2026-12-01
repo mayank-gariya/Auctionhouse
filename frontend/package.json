@@ -1,0 +1,28 @@
+{
+  "name": "auction-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@latest"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.0.0",
+    "socket.io-client": "^4.8.0",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.69.1",
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
